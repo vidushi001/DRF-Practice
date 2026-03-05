@@ -1,0 +1,41 @@
+body {
+            font-family: Arial, sans-serif;
+            background: #fffbe7;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+            margin: 40px 0;
+        }
+        .fruit-card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+            width: 240px;
+            padding: 18px;
+            text-align: center;
+            transition: transform 0.15s;
+        }
+        .fruit-card:hover {
+            transform: translateY(-4px) scale(1.04);
+        }
+        .fruit-card img {
+            border-radius: 8px;
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            margin-bottom: 14px;
+        }
+        h1 {
+            text-align: center;
+            color: #6d4529;
+            letter-spacing: 2px;
+            margin-top: 32px;
+            margin-bottom: 10px;
+        }
+        .desc {
+            color: #225021;
+            font-size: 1rem;
+        }

@@ -1,0 +1,47 @@
+{% extends "layout.html" %}
+{% block title %}Contact & Buy Fruit{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact & Buy Fruit</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Contact & Buy Fruit</h1>
+    <div style="max-width: 440px; margin: 30px auto; background: #fff; padding: 24px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07);">
+        <form method="post">
+            {% csrf_token %}
+            <label for="name" style="display:block; margin-bottom:6px;">Your Name:</label>
+            <input type="text" id="name" name="name" required style="width:100%; padding:6px; margin-bottom:14px; border-radius:4px; border: 1px solid #ddd;">
+
+            <label for="email" style="display:block; margin-bottom:6px;">Your Email:</label>
+            <input type="email" id="email" name="email" required style="width:100%; padding:6px; margin-bottom:14px; border-radius:4px; border: 1px solid #ddd;">
+
+            <label for="fruit" style="display:block; margin-bottom:6px;">Fruit you want to buy:</label>
+            <input type="text" id="fruit" name="fruit" placeholder="e.g. Apple, Banana" required style="width:100%; padding:6px; margin-bottom:14px; border-radius:4px; border: 1px solid #ddd;">
+
+            <label for="quantity" style="display:block; margin-bottom:6px;">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" required style="width:100%; padding:6px; margin-bottom:14px; border-radius:4px; border: 1px solid #ddd;">
+            
+            <label for="message" style="display:block; margin-bottom:6px;">Message (optional):</label>
+            <textarea id="message" name="message" rows="3" style="width:100%; padding:6px; margin-bottom:18px; border-radius:4px; border: 1px solid #ddd;"></textarea>
+
+            <button type="submit" style="display:block; width:100%; padding:10px 0; border:none; background:#6d4529; color:#fff; border-radius:5px; font-size:1rem; font-weight:bold; cursor:pointer;">
+                Submit
+            </button>
+        </form>
+    </div>
+    <div style="text-align: center; color: #225021; font-size: 1.1rem;">
+        <p>Want fresh fruit? Fill out the form and we'll contact you soon!</p>
+    </div>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django Contact Project</p>
+</footer>
+{% endblock %}

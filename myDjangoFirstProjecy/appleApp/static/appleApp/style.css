@@ -1,0 +1,84 @@
+
+        body {
+            background: linear-gradient(120deg, #e0ffe3 0%, #c2e9fb 100%);
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            max-width: 1050px;
+            margin: 40px auto;
+            background: #fafcfe;
+            border-radius: 25px;
+            box-shadow: 0 12px 24px 0 rgba(60, 82, 176, 0.10), 0 2px 4px rgba(0,0,0,0.05);
+            padding: 38px 32px 40px 32px;
+        }
+        h1 {
+            text-align: center;
+            color: #228B22;
+            margin-top: 0;
+            font-weight: 700;
+            font-size: 2.4rem;
+            letter-spacing: 2px;
+        }
+        .apple-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 32px;
+            margin-top: 38px;
+        }
+        .apple-card {
+            background: #fff;
+            border-radius: 19px;
+            box-shadow: 0 4px 16px 0 rgba(95, 183, 124, 0.13), 0 1.5px 4px rgba(0,0,0,0.06);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px 18px 24px 18px;
+            transition: transform 0.16s, box-shadow 0.16s;
+        }
+        .apple-card:hover {
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 8px 32px 0 rgba(60, 82, 176, 0.16), 0 2px 4px rgba(0,0,0,0.09);
+        }
+        .apple-card img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            margin-bottom: 16px;
+            object-fit: cover;
+            border: 4px solid #f3f6ff;
+            box-shadow: 0 3px 12px rgba(34,139,34,0.07);
+            background: #e9f9ee;
+        }
+        .apple-name {
+            font-size: 1.3rem;
+            color: #228B22;
+            font-weight: 600;
+            margin-bottom: 11px;
+            margin-top: 6px;
+            letter-spacing: 1px;
+        }
+        .apple-desc {
+            color: #555;
+            font-size: 1.01rem;
+            text-align: center;
+            font-weight: 400;
+            line-height: 1.56;
+            margin-bottom: 5px;
+            margin-top: 0;
+            max-width: 230px;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                padding: 15px 2vw 20px 2vw;
+            }
+            .apple-list {
+                gap: 18px;
+            }
+            .apple-card img {
+                width: 128px;
+                height: 128px;
+            }
+        }

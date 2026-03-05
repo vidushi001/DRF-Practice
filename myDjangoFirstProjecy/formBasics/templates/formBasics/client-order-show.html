@@ -1,0 +1,48 @@
+<html>
+    <body>
+        <h1>Client Orders</h1>
+        {% if clients %}
+            <table border="1" cellpadding="6">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Address</th>
+                        <th>Country</th>
+                        <th>City</th>
+                        <th>Vegetables</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for client in clients %}
+                        <tr>
+                            <td>{{ client.name }}</td>
+                            <td>{{ client.email }}</td>
+                            <td>{{ client.phone }}</td>
+                            <td>{{ client.address }}</td>
+                            <td>{{ client.country }}</td>
+                            <td>{{ client.city }}</td>
+                            <td>
+                                {% for veg in client.vegetable.all %}
+                                    {{ veg.name }}-{{ veg.price }}/kg{% if not forloop.last %}, {% endif %}
+                                {% empty %}
+                                    None
+                                {% endfor %}
+                            </td>
+                            <td>
+                                <a href="{% url 'updateclientOrder' client.id %}">Update</a>
+                            </td>
+                            <td>
+                                <a href="{% url 'deleteclientOrder' client.id %}">Delete</a>
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        {% else %}
+            <p>No clients found.</p>
+        {% endif %}
+        <a href="{% url 'client_form' %}">Add New Client</a>
+    </body>
+</html>

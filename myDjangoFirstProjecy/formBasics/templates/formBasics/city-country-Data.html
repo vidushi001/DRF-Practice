@@ -1,0 +1,24 @@
+<h1>City and Country Data</h1>
+{% if success_message %}
+    <p style="color: green;">{{ success_message }}</p>
+{% endif %}
+<table border="1" cellpadding="6">
+    <thead>
+        <tr>
+            <th>City Name</th>
+            <th>Country</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for entry in cityCountryData %}
+        <tr>
+            <td>{{ entry.name }}</td>
+            <td>{{ entry.country }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+            <td colspan="2">No city-country data found.</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <nav><a href="/">Home</a> | <a href="/about">About</a> | <a href="/contact">Contact</a> | <a href="/appleApp">Apple App</a> | <a href="/allFruit">All Fruit</a> | <a href="/allGrocery">All Grocery</a></nav>
+    <title>{% block title %}My Django Project{% endblock %}</title>
+</head>
+<body>
+    {% block content %}
+    my content
+    {% endblock %}
+    {% block footer %}
+    <footer>
+        <p>Copyright 2025 My Django Project</p>
+    </footer>
+    {% endblock %}
+</body>
+</html>

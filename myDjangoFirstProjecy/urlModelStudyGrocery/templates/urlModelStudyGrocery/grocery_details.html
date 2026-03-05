@@ -1,0 +1,26 @@
+{% extends "layout.html" %}
+{% block title %}Grocery Details{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Details</title>
+</head>
+<body>
+    <h1>{{grocery.name}} Details</h1>
+    <p>Description: {{grocery.description}}</p>
+    <p>Price: {{grocery.price}} per kg</p>
+    <img src="{{grocery.image.url}}" alt="{{grocery.name}}" width="400" height="300">
+    <p>Created At: {{grocery.created_at}}</p>
+    <a href="{% url 'all_grocery_config' %}"><button>Back to All Grocery</button></a>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django Grocery Details Project</p>
+</footer>
+{% endblock %}

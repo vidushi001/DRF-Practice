@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+{% block title %}About Us - Fresh Fruit Shop{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us - Fresh Fruit Shop</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>About Us</h1>
+    <div style="max-width: 700px; margin: 40px auto; background: #fff; padding: 26px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.07);">
+        <section style="margin-bottom: 30px;">
+            <h2 style="color: #6d4529;">Our Products</h2>
+            <p class="desc">We offer only the freshest, highest-quality fruits, sourced daily to ensure crispness, taste, and maximum nutritional value. From crunchy apples to juicy oranges, our product selection undergoes strict quality checks – your satisfaction and health are our top priorities.</p>
+        </section>
+
+        <section style="margin-bottom: 30px;">
+            <h2 style="color: #6d4529;">Our Providers</h2>
+            <p class="desc">Our trusted fruit providers are local farmers and sustainable growers renowned for their natural farming practices. These partnerships ensure that every fruit in our shop is grown responsibly, with a focus on freshness and eco-friendliness. We believe in supporting the communities that deliver the fruit straight from the orchard to your table.</p>
+        </section>
+
+        <section>
+            <h2 style="color: #6d4529;">Our Clients</h2>
+            <p class="desc">We are proud to serve a diverse range of clients, from households looking for healthy snacks to businesses seeking the best for their employees. Our clients appreciate our consistency, commitment to quality, and the friendly service that makes buying fruit a pleasure every time. Join our satisfied community and taste the difference dedication brings!</p>
+        </section>
+    </div>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django About Project</p>
+</footer>
+{% endblock %}

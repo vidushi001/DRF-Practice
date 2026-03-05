@@ -1,0 +1,30 @@
+{% extends "layout.html" %}
+{% block title %}All Grocery{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>All Grocery</title>
+</head>
+<body>
+    <h1>All Grocery</h1>
+    <div class="grocery-list">
+        {% for grocery in groceries %}
+        <div class="grocery-card" style="display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid #ccc; padding: 10px; border-radius: 10px; margin: 10px; width: 200px;">
+            <img src="{{ grocery.image.url }}" alt="{{ grocery.name }}" width="100" height="100">
+            <h2>{{ grocery.name }}</h2>
+            <p>{{ grocery.description }}-{{grocery.price}} per kg</p>
+            <a href="{% url 'grocery_details' grocery.id %}"><button>Get All Details</button></a>
+        </div>
+        {% endfor %}
+    </div>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django All Grocery Project</p>
+</footer>
+{% endblock %}

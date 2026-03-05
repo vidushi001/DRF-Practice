@@ -1,0 +1,27 @@
+{% extends "layout.html" %}
+{% block title %}Fruit Details{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Details</title>
+</head>
+<body>
+    <h1>{{fruit.name}} Details</h1>
+    <p>Description: {{fruit.description}}</p>
+    <p>Price: {{fruit.price}} per kg</p>
+    <img src="{{fruit.image.url}}" alt="{{fruit.name}}" width="400" height="300">   
+    <p>Taste: {{fruit.taste}}</p>
+    <p>Color: {{fruit.color}}</p>
+    <a href="{% url 'all_fruit_config' %}"><button>Back to All Fruit</button></a>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django Fruit Details Project</p>
+</footer>
+{% endblock %}

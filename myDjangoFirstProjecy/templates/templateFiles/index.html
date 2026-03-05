@@ -1,0 +1,49 @@
+
+{% extends "layout.html" %}
+{% load static %}
+{% block title %}Fruits Gallery{% endblock %}
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fruits Gallery</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Fruit Gallery</h1>
+    <div class="gallery">
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/1/15/Red_Apple.jpg" alt="Apple">
+            <h2>Apple</h2>
+            <p class="desc">Apples are sweet and crispy fruits that come in many varieties. They're rich in fiber and vitamin C. "An apple a day keeps the doctor away."</p>
+        </div>
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Banana-Single.jpg" alt="Banana">
+            <h2>Banana</h2>
+            <p class="desc">Bananas are one of the most popular fruits worldwide. They're high in potassium and a great source of energy for a quick snack.</p>
+        </div>
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/Orange-Fruit-Pieces.jpg" alt="Orange">
+            <h2>Orange</h2>
+            <p class="desc">Oranges are juicy citrus fruits packed with vitamin C. They're known for boosting immunity and refreshing taste.</p>
+        </div>
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/PerfectStrawberry.jpg" alt="Strawberry">
+            <h2>Strawberry</h2>
+            <p class="desc">Strawberries are bright red, sweet-smelling fruits rich in antioxidants and vitamin C. They are a delicious addition to salads and desserts.</p>
+        </div>
+        <div class="fruit-card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Grapes_on_white.jpg" alt="Grapes">
+            <h2>Grapes</h2>
+            <p class="desc">Grapes are small, round fruits that grow in clusters. They come in various colors like green, red, and purple, and are used to make raisins and wine.</p>
+        </div>
+    </div>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django Here Project</p>
+</footer>
+{% endblock %}

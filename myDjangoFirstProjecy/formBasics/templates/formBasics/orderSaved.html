@@ -1,0 +1,15 @@
+<html>
+    <body>
+        <h1>Order Saved</h1>
+        <p>Order saved successfully</p>
+        <a href="{% url 'client_form' %}">Back to Client Form</a>
+        <a href="{% url 'showclientOrders' %}">Show Client Orders</a>
+
+        {% if success_message %}
+            <p style="color: green;">{{ success_message }}</p>
+        {% endif %}
+        {% if error_message %}
+            <p style="color: red;">{{ error_message }}</p>
+        {% endif %}
+    </body>
+</html>

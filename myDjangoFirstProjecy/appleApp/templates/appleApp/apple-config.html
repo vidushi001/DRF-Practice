@@ -1,0 +1,68 @@
+{% extends "layout.html" %}
+{% block title %}Apple Varieties - Know Your Apples{% endblock %}
+{% block content %}
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Apple Varieties - Know Your Apples</title>
+    <link rel="stylesheet" href="{% static 'appleApp/style.css' %}">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>Different Types of Apples are here !</h1>
+        <div class="apple-list">
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1502741338009-cac2772e18bc?auto=format&fit=crop&w=400&q=80" alt="Red Delicious Apple">
+                <div class="apple-name">Red Delicious</div>
+                <div class="apple-desc">
+                    Bright red and heart-shaped, Red Delicious are sweet, juicy apples best enjoyed fresh. They have a mild flavor and crisp texture but bruise easily.
+                </div>
+            </div>
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1570731684628-1c7c5e96fac5?auto=format&fit=crop&w=400&q=80" alt="Granny Smith Apple">
+                <div class="apple-name">Granny Smith</div>
+                <div class="apple-desc">
+                    Known for their tartness and crunchy bite, Granny Smith apples are bright green, perfect for baking and salads as they hold their shape and flavor.
+                </div>
+            </div>
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1441239372925-ac0b51c4caa0?auto=format&fit=crop&w=400&q=80" alt="Gala Apple">
+                <div class="apple-name">Gala</div>
+                <div class="apple-desc">
+                    Gala apples are yellow-orange with red striping, delightfully sweet, and crisp. They are great for snacking and fruit salads.
+                </div>
+            </div>
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1519864600265-abb23843b260?auto=format&fit=crop&w=400&q=80" alt="Fuji Apple">
+                <div class="apple-name">Fuji</div>
+                <div class="apple-desc">
+                    Fuji apples are large, crisp, and juicy with a dense flesh. Their balanced sweetness makes them ideal for eating fresh or using in desserts.
+                </div>
+            </div>
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Honeycrisp Apple">
+                <div class="apple-name">Honeycrisp</div>
+                <div class="apple-desc">
+                    Popular for their explosive crunch and sweet-tart flavor, Honeycrisp apples are a favorite for fresh eating and salads, holding up well without browning quickly.
+                </div>
+            </div>
+            <div class="apple-card">
+                <img src="https://images.unsplash.com/photo-1448308228369-8b7c7c38a146?auto=format&fit=crop&w=400&q=80" alt="Golden Delicious Apple">
+                <div class="apple-name">Golden Delicious</div>
+                <div class="apple-desc">
+                    Pale yellow and mildly sweet, Golden Delicious apples are versatile: perfect for pies, sauces, and eating fresh. They soften when baked, making them bakery favorites.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+{% endblock %}
+{% block footer %}
+<footer>
+    <p>Copyright 2025 My Django Apple Project</p>
+</footer>
+{% endblock %}
